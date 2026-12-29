@@ -1,0 +1,13 @@
+# Raw and working data
+orders_raw.csv
+ops.db
+test_questions.csv
+transcript_v0.md
+
+# Excel temporary files
+~$*.xlsx
+~$*.xls
+
+# System files
+.DS_Store
+Thumbs.db
