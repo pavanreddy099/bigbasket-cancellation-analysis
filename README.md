@@ -53,6 +53,7 @@ The analysis is prepared for Sridevi Gadde, Head of Operations.
 - SQL and SQLite for data analysis.
 - Visual Studio Code for project documentation and SQL files.
 - ChatGPT for analytical guidance and testing support.
+- Microsoft Copilot for Version 2 assistant testing.
 
 ## Run Order
 
@@ -61,7 +62,7 @@ The analysis is prepared for Sridevi Gadde, Head of Operations.
 3. Execute SQL files 01 to 07 in order.
 4. Execute `08_extra_facts.sql` for additional investigation.
 5. Review `FACTS.md` for the verified findings.
-6. Review `TESTING.md` and the assistant folder for assistant testing and improvements.
+6. Review `TESTING.md`, `assistant/instructions_v1.md`, `assistant/instructions_v2.md` and the assistant transcripts to understand testing and improvements.
 7. Read `MEMO.md` for the final operational recommendation.
 
 ## Important Business Rules
@@ -108,4 +109,22 @@ Investigate Dark Store Website orders and Vijayawada Central as priority areas f
 | Reconciliation | Total orders match; delivered and cancelled counts match; order-value totals reconcile. | Investigate differences before proceeding. |
 | Output check | Figures match FACTS.md; rates use the correct denominator; small groups are not ranked. | Correct the response before release. |
 | Human review | Check unsupported claims; check causal language; check recommendations against available evidence. | Reject or revise the response before submission. |
+
+## Testing Summary
+
+- Version 1: 17 prompts tested, 17 passed.
+- Version 2: 3 confirmed prompts tested, 3 passed.
+- Version 2: 2 prompts not verified (P3 and Q14).
+- Human review limitations are documented in TESTING.md.
+
+## Key Findings
+
+- Overall cancellation rate increased from **5.9% in Period 1 to 13.6% in Period 2**, an increase of 7.7 percentage points.
+- Website-signup customer orders had a cancellation rate of **31.3% in Period 2**, compared with 3.9% in Period 1.
+- Dark Store Website-signup orders had a **47.6% cancellation rate** in Period 2.
+- These orders accounted for **₹67,504**, or 68% of the total cancelled order value in Period 2.
+- Vijayawada Central recorded a **28.0% cancellation rate** in Period 2.
+- Four reliable stores were above the company cancellation rate of 13.6%.
+
+These findings identify areas for further investigation. They do not establish the causes of cancellations.
 
