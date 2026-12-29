@@ -32,7 +32,7 @@ bigbasket-cancellation-assistant/
 ├── CANNOT_ANSWER.md
 ├── REVIEW_ANSWERS.md
 ├── results.json
-├── generate_data.py
+├── .gitignore
 └── README.md
 ```
 
