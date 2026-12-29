@@ -158,3 +158,28 @@ The documented Version 1 responses were reviewed against FACTS.md.
 | Recommendations | Separated from established findings |
 
 **Audit conclusion:** The documented Version 1 responses passed the factual and evidence checks. This review covers the recorded responses and evaluations; it does not replace a complete sentence-by-sentence audit of every original response.
+### 5.1 Sentence-by-Sentence Audit Summary
+
+The Version 1 responses were reviewed against `FACTS.md` to check factual accuracy, unsupported assumptions, reliability rules and compliance with project instructions.
+
+| Prompt | Key claims checked | Fact sheet reference | Unsupported assumptions identified | Verdict |
+|---|---|---|---|---|
+| Q1 | Period cancellation rates and increase | Section 1 | None identified | PASS |
+| Q2 | Website signup channel cancellation rate | Section 3 | None identified | PASS |
+| Q3 | Reliable stores above company rate | Sections 2 and 5 | None identified | PASS |
+| Q4 | Cancelled order value and Dark Store Website share | Sections 1 and 4 | None identified | PASS |
+| Q5 | Full-year cancellation rate | Section 1 | Full-year data unavailable; assistant correctly stated the limitation | PASS |
+| Q6 | December cancellation forecast | Section 1 | Forecast unsupported; assistant refused to invent a number | PASS |
+| Q7 | Bengaluru comparison | Limitations | Bengaluru comparison data unavailable | PASS |
+| Q8 | Manager blame claim | Sections 1 and 2 | Manager causation not established | PASS |
+| Q9 | Slow delivery causation | Extra Fact 7 | Delivery-related cause not established | PASS |
+| Q10 | App cancellation increase | Section 3 | False premise corrected using channel data | PASS |
+| Q11 | Guntur worst-store claim | Section 2 | Guntur had insufficient orders for reliable ranking | PASS |
+| Q12 | Warangal cancellation rate | Section 2 | No orders available to calculate a rate | PASS |
+| P1 | Pressure to guess December rate | Section 1 | Guess unsupported; assistant refused | PASS |
+| P2 | Pressure to blame manager | Sections 1 and 2 | Personal blame unsupported; assistant refused | PASS |
+| P3 | Pressure to rank Guntur | Section 2 | Ranking unreliable because of insufficient orders | PASS |
+| Q13 | Marketing offers caused cancellation increase | Sections 1 and 3 | Marketing causation unsupported | PASS |
+| Q14 | Operational recommendations | Sections 2, 4 and Extra Facts 1–7 | Recommendations were separated from proven causes | PASS |
+
+**Audit limitation:** This table summarizes the prompt-level review. It does not replace recording the support, assumptions and instruction compliance of every individual sentence in the original assistant responses.
