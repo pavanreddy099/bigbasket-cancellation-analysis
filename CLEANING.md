@@ -40,9 +40,9 @@ During data cleaning:
 .6 records with missing order value were quarantined.
 .5 records with negative order values were quarantined.
 .2 records with above ₹1,00,000 were quarantined.
-After completing these steps,the final valid_orders contain 1,587 rows.
-Reconcilation :
-1,621 - 21 - 6 - 5- 1 = 1,587
+After completing these steps,the final valid_orders dataset contain 1,587 rows.
+Reconciliation:
+1,621 - 21 - 6 - 5 - 2 = 1,587
 "Validation confirmed that the final dataset contains 1,587 valid orders.
 Invalid order values and duplicate order IDs are removed or quarantined.
 Expected missing values were retained."
