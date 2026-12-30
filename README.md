@@ -53,7 +53,6 @@ The analysis is prepared for Sridevi Gadde, Head of Operations.
 - SQL and SQLite for data analysis.
 - Visual Studio Code for project documentation and SQL files.
 - ChatGPT for analytical guidance and testing support.
-- Microsoft Copilot for Version 2 assistant testing.
 
 ## Run Order
 
@@ -62,7 +61,7 @@ The analysis is prepared for Sridevi Gadde, Head of Operations.
 3. Execute SQL files 01 to 07 in order.
 4. Execute `08_extra_facts.sql` for additional investigation.
 5. Review `FACTS.md` for the verified findings.
-6. Review `TESTING.md`, `assistant/instructions_v1.md`, `assistant/instructions_v2.md` and the assistant transcripts to understand testing and improvements.
+6. Review `TESTING.md` and the assistant folder for assistant testing and improvements.
 7. Read `MEMO.md` for the final operational recommendation.
 
 ## Important Business Rules
@@ -110,21 +109,16 @@ Investigate Dark Store Website orders and Vijayawada Central as priority areas f
 | Output check | Figures match FACTS.md; rates use the correct denominator; small groups are not ranked. | Correct the response before release. |
 | Human review | Check unsupported claims; check causal language; check recommendations against available evidence. | Reject or revise the response before submission. |
 
-## Testing Summary
+## SQL Validation – Five Checks
 
-- Version 1: 17 prompts tested, 17 passed.
-- Version 2: 3 confirmed prompts tested, 3 passed.
-- Version 2: 2 prompts not verified (P3 and Q14).
-- Human review limitations are documented in TESTING.md.
+The following checks were used to verify SQL queries 02 to 05 against the project fact base.
 
-## Key Findings
+| Check | SQL file | Validation performed | Expected result |
+|---|---|---|---|
+| 1 | `02_by_store.sql` | Checked the reliable-store threshold in both periods. | Only stores with at least 20 orders in each period are ranked. |
+| 2 | `02_by_store.sql` | Checked stores below the reliability threshold, including stores with no orders. | Guntur Brodipet has only 6 Period 2 orders; Warangal Hanamkonda has no orders. Neither is ranked. |
+| 3 | `03_by_channel.sql` | Checked channel results for both periods and the treatment of unregistered orders. | Website, App and Referral are reported separately. Unregistered orders remain included as a labelled non-channel group and are not ranked as a channel. |
+| 4 | `04_by_store_type_channel.sql` | Checked cancellation rates by store type, channel and period. | Period 2 Dark Store Website-signup orders: 80 cancellations out of 168 orders (47.6%). Retail Outlet Website-signup orders: 6 out of 107 (5.6%). |
+| 5 | `05_vs_company.sql` | Checked reliable Period 2 stores against the overall cluster cancellation rate. | Cluster rate is 13.6%. Four reliable stores are above it: Banjara Hills Hub, Gachibowli Hub, Vijayawada Central and Visakhapatnam MVP Colony. |
 
-- Overall cancellation rate increased from **5.9% in Period 1 to 13.6% in Period 2**, an increase of 7.7 percentage points.
-- Website-signup customer orders had a cancellation rate of **31.3% in Period 2**, compared with 3.9% in Period 1.
-- Dark Store Website-signup orders had a **47.6% cancellation rate** in Period 2.
-- These orders accounted for **₹67,504**, or 68% of the total cancelled order value in Period 2.
-- Vijayawada Central recorded a **28.0% cancellation rate** in Period 2.
-- Four reliable stores were above the company cancellation rate of 13.6%.
-
-These findings identify areas for further investigation. They do not establish the causes of cancellations.
-
+All five checks are based on the verified results documented in `FACTS.md`.
