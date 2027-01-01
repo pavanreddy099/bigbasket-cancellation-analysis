@@ -32,6 +32,7 @@ bigbasket-cancellation-assistant/
 ├── CANNOT_ANSWER.md
 ├── REVIEW_ANSWERS.md
 ├── results.json
+├── generate_data.py
 ├── .gitignore
 └── README.md
 ```
@@ -122,3 +123,14 @@ The following checks were used to verify SQL queries 02 to 05 against the projec
 | 5 | `05_vs_company.sql` | Checked reliable Period 2 stores against the overall cluster cancellation rate. | Cluster rate is 13.6%. Four reliable stores are above it: Banjara Hills Hub, Gachibowli Hub, Vijayawada Central and Visakhapatnam MVP Colony. |
 
 All five checks are based on the verified results documented in `FACTS.md`.
+
+## Three Key Business Insights
+
+### 1. Where the cancellation increase sits
+The overall cancellation rate increased from 5.9% in Period 1 to 13.6% in Period 2, a rise of 7.7 percentage points. The strongest channel-level change was among Website-signup customers, whose cancellation rate increased from 3.9% to 31.3%.
+
+### 2. Correcting the wrong blame
+Vijayawada Central recorded the largest increase among reliable stores, rising from 4.4% to 28.0%. However, the data does not establish that its manager caused the increase. Dark Store Website-signup cancellations also require investigation.
+
+### 3. Important analytical limitation
+The dataset does not contain cancellation reasons, website error records, marketing offer exposure or manager-level dispatch records. Therefore, the analysis identifies patterns but cannot establish their causes.

@@ -12,7 +12,7 @@ The raw BigBasket dataset was examined using Power Query to identify data qualit
 | Issue | Column | Count | Action Taken |
 |---|---|---:|---|
 | Duplicate records | order_id | 21 extra rows | Removed duplicate rows, retaining one record per order ID. |
-| Missing values | order_value | 6 | Moved records to Quarantine. |
+| Final null values | order_value | 6 | Moved records to Quarantine. |
 | Negative values | order_value | 5 | Moved records to Quarantine_Negative. |
 | High values (above ₹1,00,000) | order_value | 2 | Moved records to Quarantine_High_Value. |
 | Invalid ratings (0) | rating | 5 | Replaced with null. |
@@ -28,7 +28,7 @@ Some missing values were valid exceptions and were retained:
 |---|---:|---|
 | customer_id | 54 | Retained because these represent unregistered buyers. |
 | delivery_date | 162 | Retained because cancelled orders do not have delivery dates. |
-| rating | 558 | Retained as null because ratings were unavailable. |
+| rating | 563 | Retained as null because ratings were unavailable. |
 
 Invalid ratings were also converted to null, as explained above.
 
@@ -124,7 +124,7 @@ Delivered order value + Cancelled order value = Total order value.
 
 - `customer_id`: 54 blanks retained because they represent unregistered buyers.
 - `delivery_date`: 162 blanks retained because these orders were cancelled.
-- `rating`: 563 null values retained because ratings were unavailable or invalid.
+- rating: 563 final null values, including unavailable ratings and 9 invalid ratings (5 zeros and 4 sixes) converted to null.
 
 **Conclusion:** Cleaning transformations were applied in Power Query to prepare a consistent dataset for further analysis.
 
@@ -147,6 +147,18 @@ To compare delivered and cancelled orders across different cities.
 - Grand Total: 1,587
 
 **Conclusion:** The PivotTable provides a city-wise view of order status and helps identify differences in cancellation patterns across cities.
+
+### 7.1 City-wise Order Status Results
+
+| City | Delivered | Cancelled | Total Orders |
+|---|---:|---:|---:|
+| Guntur | 3 | 3 | 6 |
+| Hyderabad | 575 | 68 | 643 |
+| Vijayawada | 346 | 41 | 387 |
+| Visakhapatnam | 501 | 50 | 551 |
+| **Grand Total** | **1,425** | **162** | **1,587** |
+
+**Conclusion:** Hyderabad recorded the highest order volume, with 643 orders. Guntur had only 6 orders. The city-wise totals reconcile with the overall cleaned dataset.
 
 ## 8. Quarantine Summary
 

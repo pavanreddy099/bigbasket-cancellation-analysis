@@ -1,24 +1,35 @@
 # AI Usage Log
 
-## Purpose
-AI was used as a learning and analytical support tool during the BigBasket cancellation analysis project.
+## 1. Tools Used
 
-## How AI Helped
-1. Explained SQL concepts such as JOIN, GROUP BY, CTEs and conditional aggregation.
-2. Helped structure SQL queries for store-wise, channel-wise and period-wise analysis.
-3. Supported interpretation of query results and business findings.
-4. Helped identify possible data limitations and missing information.
-5. Assisted in organising project documentation and recommendations.
+- ChatGPT – SQL guidance, data interpretation, documentation structure and project review.
+- Claude – Version 1 assistant testing and response evaluation.
+- Microsoft Copilot – Version 2 assistant testing and response evaluation.
+- Microsoft Excel Power Query – Data cleaning and validation.
+- SQLite – SQL query execution and result verification.
+- Visual Studio Code – Project files and documentation editing.
+- GitHub – Version control and project submission.
 
-## My Contribution
-1. Performed data cleaning using Excel Power Query.
-2. Executed and checked SQL queries.
-3. Compared query outputs with the cleaned dataset.
-4. Investigated unusual cancellation patterns.
-5. Developed business insights and recommendations based on the evidence.
+## 2. Chat Logs
 
-## Verification
-Query results were checked against the dataset and reconciliation totals. Possible explanations were treated as hypotheses rather than confirmed causes.
+### Chat Log 1 – Data Cleaning and Fact Base
+- **Stage:** Data cleaning and SQL analysis.
+- **AI contribution:** Explained cleaning decisions, SQL queries and interpretation of results.
+- **My check:** Compared outputs with cleaned data and reconciliation totals.
+- **Correction:** Corrected inconsistencies after checking the actual dataset and query results.
 
-## Responsible AI Usage
-AI-generated suggestions were reviewed and verified before being included in the project. Final interpretations and decisions were based on the available data.
+### Chat Log 2 – Assistant Development and Testing
+- **Stage:** Version 1 assistant development and testing.
+- **AI contribution:** Helped structure assistant instructions and evaluate test responses.
+- **My check:** Compared reported figures and claims with the fact base.
+- **Correction:** Recorded unsupported claims and limitations for review.
+
+### Chat Log 3 – Version 2 and Documentation
+- **Stage:** Assistant revision and final documentation.
+- **AI contribution:** Helped revise instructions, review testing records and organise project documentation.
+- **My check:** Compared test counts and project figures with the available records.
+- **Correction:** Updated inconsistent counts and documented the limitation in the Version 1 audit evidence.
+
+## 3. One Catch
+
+AI-generated answers were not treated as automatically correct. I checked numerical claims against the fact base and corrected inconsistencies. Where the available evidence was insufficient, I documented the limitation instead of inventing an explanation.

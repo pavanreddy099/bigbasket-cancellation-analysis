@@ -165,6 +165,18 @@ The documented Version 1 responses were reviewed against FACTS.md.
 
 **Audit conclusion:** The documented Version 1 responses passed the factual and evidence checks. This review covers the recorded responses and evaluations; it does not replace a complete sentence-by-sentence audit of every original response.
 
+### Version 1 Audit Evidence Limitation
+
+The available Version 1 testing document contains summaries of the assistant's responses rather than the complete, unedited four-field responses.
+
+Therefore:
+- Numerical claims and expected behaviours were checked against the available summaries and fact base.
+- The recorded PASS results are based on the available testing evidence.
+- A complete sentence-by-sentence audit of the original responses could not be independently verified.
+- No missing original response wording has been reconstructed or invented.
+
+**Audit status:** Summary-level verification completed; verbatim sentence-level verification remains unavailable.
+
 ### 5.1 Sentence-by-Sentence Audit Summary
 
 The Version 1 responses were reviewed against `FACTS.md` to check factual accuracy, unsupported assumptions, reliability rules and compliance with project instructions.
