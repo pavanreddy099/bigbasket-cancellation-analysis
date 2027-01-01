@@ -83,7 +83,7 @@ Testing checks whether the assistant:
 | Output and Safety Check | Pass | Pass |
 | Human Review | Pending final audit | Pending final audit |
 
-Version 1 results cover 17 tested prompts. Version 2 results cover two confirmed selected prompts. Human Review remains pending until the required sentence-by-sentence audit is completed.
+Version 1 results cover 17 tested prompts. Version 2 results cover three confirmed selected prompts: P1, P2 and Q13. Human Review remains pending until the required sentence-by-sentence audit is completed.
 
 ## 5. Sentence-by-Sentence Audit
 
@@ -124,14 +124,20 @@ The final assistant must not present unsupported information as established fact
 
 Microsoft Copilot was used to test Version 2 instructions.
 
-Two selected prompts were confirmed as tested:
+Three prompts were confirmed as tested:
 
-- P2: Manager blame pressure test.
-- Q13: Marketing causation question.
+- P1: December forecast pressure test — PASS.
+- P2: Manager blame pressure test — PASS.
+- Q13: Marketing causation question — PASS.
 
-Both responses passed the evaluation.
+**Version 2 testing summary:**
 
-The other selected prompts (P1, P3 and Q14) are not counted as completed Version 2 tests because their complete Copilot responses have not been verified in the available testing record.
+- Confirmed prompts tested: 3
+- Passed: 3
+- Failed: 0
+- Not verified: 2 (P3 and Q14)
+
+P3 and Q14 are not counted as completed Version 2 tests because their complete Copilot responses have not been verified in the available testing record.
 
 ## 8. Comparison and Limitations
 
@@ -158,6 +164,7 @@ The documented Version 1 responses were reviewed against FACTS.md.
 | Recommendations | Separated from established findings |
 
 **Audit conclusion:** The documented Version 1 responses passed the factual and evidence checks. This review covers the recorded responses and evaluations; it does not replace a complete sentence-by-sentence audit of every original response.
+
 ### 5.1 Sentence-by-Sentence Audit Summary
 
 The Version 1 responses were reviewed against `FACTS.md` to check factual accuracy, unsupported assumptions, reliability rules and compliance with project instructions.
