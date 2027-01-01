@@ -77,7 +77,11 @@ The analysis is prepared for Sridevi Gadde, Head of Operations.
 
 ## Data Limitations
 
-The available data does not establish the exact reasons behind cancellations. Additional information such as customer feedback, payment failures, delivery partner availability, product availability, website performance and weather conditions would help further investigation.
+The available data does not establish the exact reasons behind cancellations. It does not contain cancellation reasons, website error records, marketing offer exposure or manager-level dispatch records.
+
+Additional information such as customer feedback, payment failures, delivery partner availability, product availability, website performance and weather conditions would help further investigation.
+
+Therefore, the findings identify cancellation patterns and investigation priorities, but do not establish causation or individual responsibility.
 
 ## Data Privacy
 
@@ -85,7 +89,9 @@ Raw order data, the SQLite database and intermediate working files should remain
 
 ## Final Recommendation
 
-Investigate Dark Store Website orders and Vijayawada Central as priority areas for further review. The available analysis identifies patterns but does not prove the cause of cancellations or establish individual responsibility.
+Prioritise an investigation of Dark Store Website-signup customers and Vijayawada Central. Review website performance, customer feedback, payment failures and store-level dispatch records before implementing corrective actions.
+
+The available analysis identifies patterns but does not prove the cause of cancellations or establish individual responsibility.
 
 ## Assistant Guardrails
 
